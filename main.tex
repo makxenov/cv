@@ -1,0 +1,139 @@
+%!TEX TS-program = xelatex
+\documentclass[a4paper]{adcv}
+
+\usepackage[russian]{babel}
+
+\title{Михаил Аксенов}
+
+\adcvname{Михаил}{Аксенов}{}
+\adcvtitle{Инженер-программист}
+\adcvaddress{}{}{Москва}{РФ}
+\adcvlinkedin{makxenov}
+\adcvtelegram{makxenov}
+\adcvemail{miaks1511}{mail}{ru}
+\adcvphone{(+7) 900 364 4225}
+\adcvdate{2026}
+
+\begin{document}
+
+Инженер с 7 годами опыта коммерческой разработки. Специализация в области построения и оптимизаций систем с высокими требованиями к производительности, виртуальных машин, разработки компиляторов. Основной язык программирования -- C++, операционная система Linux.
+
+Выпускник ВМК МГУ им. М.В. Ломоносова, магистр.
+
+\section{Опыт работы}
+
+\begin{adcvtabletwo}
+  \adcvrowtwo{\adcvcompany{=nil; Foundation} Инженер-программист, Лимассол}{Октябрь 2022--Июнь 2025}
+  \adcvrowmulti{
+  Работал над проектами \href{https://nil.foundation/blog/post/circuit-compiler}{zkLLVM circuit compiler\faExternalLink*} и \href{https://nil.foundation/blog/post/nil_zkSharding}{zkSharding\faExternalLink*}.
+  \newline
+  \textit{Инструменты и технологии:}
+  \newline
+  C++23 | CMake | LLVM | EVM | Go | Nix | Ansible | GitHub Actions
+  \newline
+  \textit{Основные достижения:}
+  \begin{itemize}
+    \item Реализовал новый LLVM-таргет для компиляции C++-кода в арифметические circuit-представления
+    \item Расширил LLVM IR для поддержки новых типов данных, необходимых для криптографических алгоритмов
+    \item Обеспечил компиляцию и верификацию ряда ключевых алгоритмов (Merkle Tree, ZK Bridge)
+    \item Занимался наставничеством (менторством) junior-специалистов и новых сотрудников, формировал задачи и проводил code review
+    \item Настраивал CI/CD для проекта
+    \item Реализовывал микросервисы инфраструктуры доказательства блоков для zkSharding на Go
+  \end{itemize}
+  }
+  \adcvrowskip
+  \adcvrowtwo{\adcvcompany{Huawei Russian Research Institute} Инженер-программист, Москва}{Ноябрь 2019--Октябрь 2022}
+  \adcvrowmulti{
+    Работал в проекте \href{https://gitcode.com/openharmony/arkcompiler_runtime_core}{ARK Runtime\faExternalLink*} над разработкой платформы выполнения приложений для HarmonyOS.
+    \newline
+    \textit{Инструменты и технологии:}
+    \newline
+    C++17 | CMake | Java | AOSP | Python | Bash | Node.js | Gitlab CI | Jenkins
+    \newline
+    \textit{Основные достижения:}
+    \begin{itemize}
+      \item Спроектировал интерфейс взаимодействия виртуальной машины с инструментами разработчика
+      \item Реализовал полный цикл отладки Java-кода на виртуальной машине: от поддержки в runtime до интеграции с IDE
+      \item Участвовал в поддержке спецификации языка Java: реализовывал JNI и компоненты ядра стандартной библиотеки
+      \item Улучшил производительность интерпретатора на 2\%
+      \item Внедрил в сборщик мусора новый дизайн на основе плагинов
+    \end{itemize}
+  }
+  \adcvrowskip
+  \adcvrowtwo{\adcvcompany{Samsung R\&D Institute Russia} Инженер-программист, Москва}{Октябрь 2018--Ноябрь 2019}
+    \adcvrowmulti{
+      Работал в проекте \textit{.NET Runtime \& Tools} над поддержкой платформы .NET для операционной системы Tizen.
+      \newline
+    \textit{Инструменты и технологии:}
+    \newline
+    C++11 | C\#/.NET | LLVM
+    \newline
+    \textit{Основные достижения:}
+    \begin{itemize}
+      \item Спроектировал и реализовал инструмент для анализа coredump пользовательских приложений на C\#, позволяющий извлекать специфичную runtime-информацию, представлять её в удобном виде и ускорять выявление причин аварийных завершений
+      \item Реализовал отладчик на базе LLDB и netcoredbg, обеспечивающий отладку приложений, одновременно исполняющих C\# и C++ код
+    \end{itemize}
+}
+  \adcvrowskip
+  \adcvrowtwo{\adcvcompany{ИСП РАН}, Лаборант, Москва}{Октябрь 2016--Июль 2018}
+    \adcvrowmulti{
+    \textit{Инструменты и технологии:}
+    Python | TensorFlow
+    \newline
+    \textit{Основные достижения:}
+    \begin{itemize}
+      \item Провёл исследование по применению модели машинного перевода на основе рекуррентной нейронной сети для задачи исправления ошибок в текстах
+      \item Выполнил сравнительное исследование алгоритмов анализа социальных графов
+    \end{itemize}
+    }
+\end{adcvtabletwo}
+
+\newpage
+
+\section{Образование}
+
+\begin{adcvtabletwo}
+  \adcvrowtwo{\adcvcompany{МГУ им. М.В. Ломоносова} Магистр}{2020}
+  \adcvrowmulti{Прикладная математика и информатика \newline Москва}
+  \adcvrowskip
+  \adcvrowtwo{\adcvcompany{МГУ им. М.В. Ломоносова} Бакалавр}{2018}
+  \adcvrowmulti{Кафедра системного программирования \newline Москва}
+\end{adcvtabletwo}
+
+\section{Навыки}
+
+% \begin{adcvskilltable}
+
+\begin{tabular}{ c c }
+\color{coralpink}\skillsection{Языки программирования} & \skillsection{Инструменты и фреймворки} \\
+\adcvskill{C++}{4} & \adcvskill{gdb, binutils}{5} \\
+\adcvskill{Python, Go, Bash}{3} & \adcvskill{Boost, LLVM, EVM, Nix, Ansible}{3} \\
+\adcvskill{Java, C\#, Javascript}{2} & \adcvskill{TensorFlow, numpy, matplotlib}{2}
+\end{tabular}
+% \end{adcvskilltable}
+
+
+\section{Courses}
+
+\begin{adcvtabletwo}
+  \adcvrowtwo{\textbf{Business Outcome Enablement}, Global Knowledge, Oslo, Norway}{2017}
+
+\end{adcvtabletwo}
+
+
+
+\section{Знание языков}
+
+
+  \textbf{Русский}: Родной
+
+  \textbf{Английский}: Продвинутый (C1)
+
+  \textbf{Испанский}: Начальный (A2)
+
+\section{Профессиональные интересы}
+
+Многопоточная обработка данных, модели памяти, компиляторы, инструменты отладки программ, ядро Linux
+
+
+\end{document}
