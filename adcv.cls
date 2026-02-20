@@ -251,6 +251,9 @@
 \newlength\adcv@leftcentercol
 \newlength\adcv@centerrightcol
 \newlength\adcv@langcol
+\newlength\adcv@skillsep
+\newlength\adcv@skillw
+\newlength\adcv@skilluseful
 
 \setlength{\adcv@leftcol}{35em}
 \setlength{\adcv@rightcol}{16em}
@@ -268,6 +271,10 @@
 \setlength\adcv@langcol{0.2\adcv@centerrightcol}
 \addtolength{\adcv@langcol}{-2\tabcolsep}
 \addtolength{\adcv@langcol}{-2\arrayrulewidth}
+\setlength{\adcv@skillsep}{4em}
+\setlength{\adcv@skilluseful}{\textwidth}
+\addtolength{\adcv@skilluseful}{-\adcv@skillsep}
+\setlength{\adcv@skillw}{0.5\adcv@skilluseful}
 
 % Colours
 
@@ -466,6 +473,8 @@
 
 \newcommand*{\adcvrowskip}{\tabularnewline[-\parskip]}
 
+\newenvironment*{adcvskilltable}{\begin{longtable}[l]{@{}>{\centering}p{\adcv@skillw}@{\hspace{\adcv@skillsep}} @{}>{\centering}p{\adcv@skillw}@{}}}{\end{longtable}}
+
 % Languages
 
 \newenvironment*{adcvlanguages}{\begin{longtable}[l]{@{}>{\raggedleft}p{\adcv@leftcol}@{\hspace{\adcv@colsep}} @{}p{\adcv@centerrightcol}@{}}}{\end{longtable}}
@@ -637,11 +646,11 @@
 \newcommand*{\adcvpresentation}[2]{\item #1\\{\small\lighttext #2}}
 
 \newcommand*{\adcvskill}[2]{
-    \textcolor{lightgray}{\textbf{#1}}\hfill
+    \textbf{#1}\hfill
     \foreach \x in {1,...,5}{%
       \space{\ifnumgreater{\x}{#2}{\color{gray}}{\color{coralpink}}\faCircle}}%
 }
 
 \newcommand*{\skillsection}[1]{
-    \textit{\textcolor{coralpink}#1}
+    \textit{\large\textcolor{coralpink}#1}
 }
